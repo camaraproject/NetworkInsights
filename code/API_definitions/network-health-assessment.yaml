@@ -137,6 +137,10 @@ paths:
           $ref: "../common/CAMARA_common.yaml#/components/responses/NotFound404"
 
 components:
+  securitySchemes:
+    openId:
+      $ref: "../common/CAMARA_common.yaml#/components/securitySchemes/openId"
+
   schemas:
     NetworkId:
       description: Network ID in UUID format (unique identifier of the analyzed network)
