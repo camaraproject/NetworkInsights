@@ -119,7 +119,7 @@ paths:
       description: |
         Query 5G traffic statistics information for aggregated network-level data.
         If no data is available for the requested period, returns `200 OK` with an empty `records` array.
-      operationId: getTrafficAnalysis
+      operationId: listTrafficAnalysis
       security:
         - openId:
             - network-traffic-analysis:traffic-analysis:read
